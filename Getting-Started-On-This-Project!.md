@@ -6,7 +6,8 @@ Welcome to my project! My name is Alex Murphy. Listed in this doc is all the bas
 * CURRENT ADMINISTRATORS - Alex Murphy. 
 * CURRENT COLLABORATORS - Gregory Fernandez.
 
-If you have any questions, would like to contribute and be added to the Collaborator list, or anything else, then please reach out to an administator for clarification here on GitHub.
+**QUESTIONS, CONCERNS, OR WANT TO COLLABORATE?**
+If you have any questions, would like to contribute and be added to the Collaborator list, or anything else, then please reach out to Alex Murphy (administrator) for clarification here on GitHub.
 
 **THE MAIN BRANCH:**
 The main branch for the project is the "integration" branch. If you want to pull latest for the project, it will be from this branch. If you want to merge changes into the project, it will for the time being be into this branch.
