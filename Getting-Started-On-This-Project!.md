@@ -8,4 +8,9 @@ The main branch for the project is the "integration" branch. If you want to pull
 **BRANCH MERGE SETTINGS:**
 Unless you are an administrator for this project you are required to go through status checks before merging your code into the main branch (integration). A Pull Request (PR) will have to be approved by an administrator here on GitHub and the branch has to be up-to-date before merging in.
 
+**CONTRIBUTION PROCEDURE:**
+If you want to contribute to this project, you will need to go through these steps when making changes -
+* Grab the branch you want to work off of and branch off of it locally. Name this branch using this mechanic: "amurphy_description_of_branch".
+* 
+
 
