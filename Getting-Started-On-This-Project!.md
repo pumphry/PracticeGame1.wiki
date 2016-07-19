@@ -5,6 +5,7 @@ Welcome to my project! My name is Alex Murphy. Listed in this doc is all the bas
 **CURRENT ADMINISTRATORS AND CONTRIBUTORS:**
 * CURRENT ADMINISTRATORS - Alex Murphy. 
 * CURRENT COLLABORATORS - Gregory Fernandez.
+
 If you have any questions, would like to contribute and be added to the Collaborator list, or anything else, then please reach out to an administator for clarification here on GitHub.
 
 **THE MAIN BRANCH:**
