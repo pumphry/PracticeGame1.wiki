@@ -3,8 +3,8 @@ Dear Contributor,
 Welcome to my project! My name is Alex Murphy. Listed in this doc is all the basic information you need to get set up and running with this project once you've cloned it from here on GitHub!
 
 ## **CURRENT ADMINISTRATORS AND CONTRIBUTORS:**
-* CURRENT ADMINISTRATORS - Alex Murphy. 
-* CURRENT COLLABORATORS - Gregory Fernandez.
+
+The complete list of administrators and collaborators can be viewed [at this link](https://github.com/pumphry/PracticeGame1/wiki/Collaborator-Directory).
 
 ## **QUESTIONS, CONCERNS, OR WANT TO COLLABORATE?**
 
