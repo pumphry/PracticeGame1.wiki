@@ -8,7 +8,7 @@ Welcome to my project! My name is Alex Murphy. Listed in this doc is all the bas
 
 ## **QUESTIONS, CONCERNS, OR WANT TO COLLABORATE?**
 
-If you have any questions, would like to contribute and be added to the Collaborator list, or anything else, then please reach out to Alex Murphy (administrator) for clarification here on GitHub.
+If you have any questions, would like to contribute and be added to the Collaborator list, or anything else, then please reach out to Alex Murphy (administrator) for clarification here on GitHub or at the email alexjmurphy90@gmail.com.
 
 ## **THE MAIN BRANCH:**
 
