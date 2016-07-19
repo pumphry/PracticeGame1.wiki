@@ -4,7 +4,7 @@ Welcome to my project! My name is Alex Murphy. Listed in this doc is all the bas
 
 ## **CURRENT ADMINISTRATORS AND CONTRIBUTORS:**
 
-The complete list of administrators and collaborators can be viewed [at this link](https://github.com/pumphry/PracticeGame1/wiki/Collaborator-Directory).
+[The complete list of administrators and collaborators can be viewed at this link.](https://github.com/pumphry/PracticeGame1/wiki/Collaborator-Directory)
 
 ## **QUESTIONS, CONCERNS, OR WANT TO COLLABORATE?**
 
