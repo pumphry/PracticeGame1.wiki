@@ -1,4 +1,4 @@
-# WELCOME TO THE PracticeGame1 WIKI!
+# Welcome to the PracticeGame1 Wiki!
 
 ## WHAT IS THIS PROJECT?
 
