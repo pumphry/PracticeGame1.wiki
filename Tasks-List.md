@@ -7,7 +7,7 @@ This is a list of all short-term upcoming tasks that need to be tackled for this
 * **COMPLETED TASK:** If you've completed a task and merged the changes into integration branch then annotate it with "(Completed - First_Name Last_Name)". 
 * **TASK CREATED BUT NOT YET STARTED:** When you are creating a task that hasn't been started DO NOT annotate.
 
-### Tasks:
+## Current Tasks:
 
 1. Make archer AI obstacles fire arrows (Completed - Alex Murphy).
 2. Make Popups expand out on opening and shrink down on closing (In Progress - Alex Murphy).
