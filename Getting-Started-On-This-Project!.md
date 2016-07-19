@@ -2,13 +2,11 @@ Dear Contributor,
 
 Welcome to my project! My name is Alex Murphy. Listed in this doc is all the basic information you need to get set up and running with this project once you've cloned it from here on GitHub!
 
-## **CURRENT ADMINISTRATORS AND COLLABORATORS:**
-
-[The complete list of administrators and collaborators can be viewed at this link.](https://github.com/pumphry/PracticeGame1/wiki/Collaborator-Directory)
-
 ## **QUESTIONS, CONCERNS, OR WANT TO COLLABORATE?**
 
 If you have any questions, would like to contribute and be added to the Collaborator list, or anything else, then please reach out to Alex Murphy (administrator) for clarification here on GitHub or at the email alexjmurphy90@gmail.com.
+
+[The complete list of administrators and collaborators can be viewed at this link.](https://github.com/pumphry/PracticeGame1/wiki/Collaborator-Directory)
 
 ## **THE MAIN BRANCH:**
 
