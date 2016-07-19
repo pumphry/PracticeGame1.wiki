@@ -3,7 +3,7 @@
 This is a list of all short-term upcoming tasks that need to be tackled for this project since I am too cheap to pay for Jira right now. Collaborators can pick up tasks off this page and work on them as well as adding in tasks of their own. It should help provide guidance on what to work on.
 
 ### How to track progress on a task:
-When you are working on a task annotate the task here with "(In Progress - Your_Name_Here)". If you've completed a task and merged the changes into integration branch then annotate it with "(Completed)". When you are creating a task that hasn't been started do not annotate.
+When you are working on a task annotate the task here with "(In Progress - First_Name Last_Name)". If you've completed a task and merged the changes into integration branch then annotate it with "(Completed)". When you are creating a task that hasn't been started do not annotate.
 
 ### Tasks:
 
