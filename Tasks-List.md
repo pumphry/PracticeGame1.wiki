@@ -7,5 +7,5 @@ When you are working on a task annotate the task here with "(In Progress - First
 
 ### Tasks:
 
-1. Make archer AI obstacles fire arrows (Completed).
+1. Make archer AI obstacles fire arrows (Completed - Alex Murphy).
 2. Make Popups expand out on opening and shrink down on closing (In Progress - Alex Murphy).
