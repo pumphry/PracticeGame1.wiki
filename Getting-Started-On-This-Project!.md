@@ -32,3 +32,5 @@ If you want to contribute to this project, you will need to go through these ste
 * You will need to have downloaded and installed the latest version of the Unity Game Engine to run the project on. To grab the latest version of the Unity Game Engine, go to this link - https://unity3d.com/get-unity/update
 * You will also need either the 2015 Community edition of Visual Studio or the professional version. The Community version is free to download. This is what the script solution will be edited on and will couple with Unity for debugging purposes.
 * (RECOMMENDED) I personally use SourceTree by Atlassian, which is a free software that you can download that will give you a client for Git. It makes the process of commiting, pulling latest, etc. much simpler. There are also other clients that do this that you can explore but they aren't technically necessary. 
+
+### Now you're all set!
