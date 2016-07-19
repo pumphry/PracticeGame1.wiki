@@ -19,3 +19,8 @@ If you want to contribute to this project, you will need to go through these ste
 * When you are ready to merge your changes back in to "integration" or another branch **make sure you grab latest on the branch you want to merge into and resolve any conflicts or issues that occur!**
 * Once you have latest and have resolved all conflicts and other issues you can do a Pull Request (PR) here on GitHub.
 * Once that is reviewed and you have made all changes requested by the Administrator who reviews your PR and it is marked ready to integrate then you may merge your branch into the branch you requested to merge into. NOTE: An administrator may do this for you in some cases.
+
+**NECESSARY SOFTWARE TO RUN PROJECT:**
+* You will need to have downloaded and installed the latest version of the Unity Game Engine to run the project on. To grab the latest version of the Unity Game Engine, go to this link - https://unity3d.com/get-unity/update
+* You will also need either the 2015 Community edition of Visual Studio or the professional version. The Community version is free to download. This is what the script solution will be edited on and will couple with Unity for debugging purposes.
+* I personally use SourceTree by Atlassian, which is a free software that you can download that will give you a client for Git. It makes the process of commiting, pulling latest, etc. much simpler. There are also other clients that do this that you can explore but they aren't technically necessary. 
