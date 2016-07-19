@@ -3,8 +3,8 @@ Dear Contributor,
 Welcome to my project! My name is Alex Murphy. Listed in this doc is all the basic information you need to get set up and running with this project once you've cloned it from here on GitHub!
 
 **CURRENT ADMINISTRATORS AND CONTRIBUTORS:**
-CURRENT ADMINISTRATORS - Alex Murphy. 
-CURRENT COLLABORATORS - Gregory Fernandez.
+* CURRENT ADMINISTRATORS - Alex Murphy. 
+* CURRENT COLLABORATORS - Gregory Fernandez.
 If you have any questions, would like to contribute and be added to the Collaborator list, or anything else, then please reach out to an administator for clarification here on GitHub.
 
 **THE MAIN BRANCH:**
