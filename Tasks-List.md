@@ -1,0 +1,8 @@
+## What is This?
+
+This is a list of all short-term upcoming tasks that need to be tackled for this project. When you are working on a task annotate the task here with "(In Progress)". If you've completed a task and merged the changes into integration branch then list it as "(Completed)". When you are creating a task that hasn't been started do not annotate.
+
+### Tasks:
+
+1. Make archer AI obstacles fire arrows (Completed).
+2. Make Popups expand out on opening and shrink down on closing (In Progress).
