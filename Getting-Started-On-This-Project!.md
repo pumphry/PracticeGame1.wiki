@@ -10,7 +10,7 @@ Unless you are an administrator for this project you are required to go through 
 
 **CONTRIBUTION PROCEDURE:**
 If you want to contribute to this project, you will need to go through these steps when making changes -
-* Grab the branch you want to work off of and branch off of it locally. Name this branch using this mechanic: "amurphy_description_of_branch".
+* Grab the branch you want to work off of and branch off of it locally. Name this branch using the naming mechanic first letter of first name, last name, underscore, description with words separated by underscores. Here is an example: "amurphy_update_game_over_popup".
 * 
 
 
