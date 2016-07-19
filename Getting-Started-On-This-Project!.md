@@ -3,7 +3,9 @@ Dear Contributor,
 Welcome to my project! My name is Alex Murphy. Listed in this doc is all the basic information you need to get set up and running with this project once you've cloned it from here on GitHub!
 
 **CURRENT ADMINISTRATORS AND CONTRIBUTORS:**
-As of right now the only contributor is Alex Murphy who is also the only administrator. If you have any questions, would like to contribute and be added to the contributor list, or anything else, then please reach out to him for clarification here on GitHub.
+CURRENT ADMINISTRATORS - Alex Murphy. 
+CURRENT COLLABORATORS - Gregory Fernandez.
+If you have any questions, would like to contribute and be added to the Collaborator list, or anything else, then please reach out to an administator for clarification here on GitHub.
 
 **THE MAIN BRANCH:**
 The main branch for the project is the "integration" branch. If you want to pull latest for the project, it will be from this branch. If you want to merge changes into the project, it will for the time being be into this branch.
