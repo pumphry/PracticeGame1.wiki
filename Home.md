@@ -10,7 +10,7 @@ If you would like to collaborate on this project, please message me here on GitH
 
 ## PROJECT SETUP
 
-If you'd like to set this project up, just clone this repository and [follow the instructions in this link](https://github.com/pumphry/PracticeGame1/wiki/Getting-Started-On-This-Project!).
+If you'd like to set this project up, just clone the project repository and then [follow the instructions in this link](https://github.com/pumphry/PracticeGame1/wiki/Getting-Started-On-This-Project!).
 
 ## FOLLOW OUR PROJECT UPDATES
 
