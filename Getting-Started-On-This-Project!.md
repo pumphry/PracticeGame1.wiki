@@ -2,6 +2,9 @@ Dear Contributor,
 
 Welcome to my project! My name is Alex Murphy. Listed in this doc is the basic information you need to get set up with this project once you've cloned it from here on GitHub!
 
+**CURRENT ADMINISTRATORS AND CONTRIBUTORS:**
+As of right now the only contributor is Alex Murphy who is also the only administrator. If you have any questions, would like to contribute and be added to the contributor list, or anything else, then please reach out to him for clarification here on GitHub.
+
 **THE MAIN BRANCH:**
 The main branch for the project is the "integration" branch. If you want to pull latest for the project, it will be from this branch. If you want to merge changes into the project, it will for the time being be into this branch.
 
@@ -10,7 +13,9 @@ Unless you are an administrator for this project you are required to go through 
 
 **CONTRIBUTION PROCEDURE:**
 If you want to contribute to this project, you will need to go through these steps when making changes -
-* Grab the branch you want to work off of and branch off of it locally. Name this branch using the naming mechanic first letter of first name, last name, underscore, description with words separated by underscores. Here is an example: "amurphy_update_game_over_popup".
-* 
-
-
+* Grab the branch you want to work off of and branch off of it locally. 
+* Name this branch using the naming mechanic first letter of first name, last name, underscore, description with words separated by underscores. Here is an example to clarify using my name (Alex Murphy): "amurphy_update_game_over_popup".
+* Always detail your local with descriptions of what you did that are clear and readable.
+* When you are ready to merge your changes back in to "integration" or another branch **make sure you grab latest on the branch you want to merge into and resolve any conflicts or issues that occur!**
+* Once you have latest and have resolved all conflicts and other issues you can do a Pull Request (PR) here on GitHub.
+* Once that is reviewed and you have made all changes requested by the Administrator who reviews your PR and it is marked ready to integrate then you may merge your branch into the branch you requested to merge into. NOTE: An administrator may do this for you in some cases.
