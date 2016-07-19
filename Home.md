@@ -15,5 +15,3 @@ If you'd like to set this project up, just clone the project repository and then
 ## FOLLOW OUR PROJECT UPDATES
 
 If you would like to follow the project's progress, you can check my [Blog](http://alexjmurphy.weebly.com/blog.html) where I will be posting regular updates on it along with gameplay footage.
-
-
