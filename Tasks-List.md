@@ -4,5 +4,5 @@ This is a list of all short-term upcoming tasks that need to be tackled for this
 
 ### Tasks:
 
-1. Make archer AI obstacles fire arrows (Completed).
-2. Make Popups expand out on opening and shrink down on closing (In Progress).
+1.) Make archer AI obstacles fire arrows (Completed).
+2.) Make Popups expand out on opening and shrink down on closing (In Progress).
